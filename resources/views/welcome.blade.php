@@ -17,6 +17,7 @@
             <div class="flex flex-wrap items-center gap-2 sm:gap-3">
                 <a href="#tools" class="rounded-lg px-3 py-2 text-sm font-semibold text-gray-700 hover:bg-green-50 hover:text-green-800">Farmer tools</a>
                 <a href="#how-it-works" class="rounded-lg px-3 py-2 text-sm font-semibold text-gray-700 hover:bg-green-50 hover:text-green-800">How it works</a>
+                <a href="#pricing" class="rounded-lg px-3 py-2 text-sm font-semibold text-gray-700 hover:bg-green-50 hover:text-green-800">Pricing</a>
                 <a href="{{ route('about') }}" class="rounded-lg px-3 py-2 text-sm font-semibold text-gray-700 hover:bg-green-50 hover:text-green-800">About</a>
                 @auth
                     <a href="{{ route('dashboard') }}" class="rounded-lg border border-green-700 px-4 py-2 text-sm font-bold text-green-800 hover:bg-green-50">My dashboard</a>
@@ -130,6 +131,44 @@
                     </article>
                 </div>
             </div>
+        </section>
+
+        <section id="pricing" class="mx-auto max-w-7xl px-5 py-16 lg:px-8 lg:py-20">
+            <div class="mx-auto max-w-2xl text-center">
+                <p class="text-sm font-bold uppercase tracking-wider text-green-700">Simple, transparent pricing</p>
+                <h2 class="mt-3 text-3xl font-extrabold tracking-tight text-gray-900 sm:text-4xl">Useful tools, free to use.</h2>
+                <p class="mt-4 text-lg leading-7 text-gray-600">This project currently has one plan. No paid tiers or payment system are offered.</p>
+                <p class="mt-2 text-gray-600" lang="ur" dir="rtl">اس وقت تمام دستیاب سہولیات مفت ہیں۔ کوئی ادائیگی یا سبسکرپشن پلان موجود نہیں۔</p>
+            </div>
+
+            <article class="mx-auto mt-10 max-w-3xl overflow-hidden rounded-3xl border-2 border-green-600 bg-white shadow-xl">
+                <div class="grid md:grid-cols-[0.85fr_1.15fr]">
+                    <div class="bg-gradient-to-br from-green-800 to-emerald-600 p-7 text-white md:p-9">
+                        <span class="inline-flex rounded-full bg-white/15 px-3 py-1 text-sm font-bold ring-1 ring-white/25">Current plan</span>
+                        <h3 class="mt-5 text-2xl font-extrabold">Free</h3>
+                        <p class="mt-3 flex items-baseline gap-2">
+                            <span class="text-4xl font-extrabold">PKR 0</span>
+                            <span class="text-green-100">/ month</span>
+                        </p>
+                        <p class="mt-4 leading-6 text-green-50">No payment required to use the current project features.</p>
+                        @auth
+                            <a href="{{ route('dashboard') }}" class="mt-7 inline-flex w-full justify-center rounded-xl bg-white px-5 py-3 font-bold text-green-900 transition hover:bg-green-50">Go to dashboard</a>
+                        @else
+                            <a href="{{ route('register') }}" class="mt-7 inline-flex w-full justify-center rounded-xl bg-white px-5 py-3 font-bold text-green-900 transition hover:bg-green-50">Create an account</a>
+                        @endauth
+                    </div>
+                    <div class="p-7 md:p-9">
+                        <h4 class="text-lg font-bold text-gray-900">Included in the current project</h4>
+                        <ul class="mt-5 space-y-4 text-gray-700">
+                            <li class="flex gap-3"><span class="font-bold text-green-700" aria-hidden="true">✓</span><span>Crop photo checks with a basic image-based estimate</span></li>
+                            <li class="flex gap-3"><span class="font-bold text-green-700" aria-hidden="true">✓</span><span>General crop suggestions based on soil, season, and water availability</span></li>
+                            <li class="flex gap-3"><span class="font-bold text-green-700" aria-hidden="true">✓</span><span>English and Urdu guidance, with voice-assisted input</span></li>
+                            <li class="flex gap-3"><span class="font-bold text-green-700" aria-hidden="true">✓</span><span>Personal crop-check history after signing in</span></li>
+                        </ul>
+                        <p class="mt-6 border-t border-gray-100 pt-4 text-sm leading-6 text-gray-500">Crop checks and recommendations are educational starting points, not confirmed diagnoses or guaranteed farming outcomes. Paid plans are not currently available.</p>
+                    </div>
+                </div>
+            </article>
         </section>
 
         <section class="mx-auto max-w-7xl px-5 py-14 lg:px-8">
