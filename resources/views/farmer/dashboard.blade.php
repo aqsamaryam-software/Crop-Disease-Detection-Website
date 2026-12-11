@@ -1,18 +1,23 @@
 @extends('layouts.app')
 @section('content')
 
-<section class="relative mb-8 overflow-hidden rounded-3xl bg-gradient-to-br from-green-800 via-green-700 to-emerald-600 px-6 py-10 text-white shadow-xl md:px-10 md:py-12">
-    <div class="pointer-events-none absolute -right-12 -top-16 h-64 w-64 rounded-full border-[28px] border-white/10"></div>
-    <div class="pointer-events-none absolute -bottom-28 right-40 h-56 w-56 rounded-full bg-lime-300/10"></div>
-    <div class="relative max-w-3xl">
-        <p class="mb-3 inline-flex items-center gap-2 rounded-full bg-white/15 px-3 py-1 text-sm font-semibold text-green-50 ring-1 ring-white/20">
-            <span aria-hidden="true">🌱</span> Your farm companion
-        </p>
-        <h1 class="text-3xl font-bold tracking-tight md:text-4xl">Welcome back, {{ Auth::user()->name }}!</h1>
-        <p class="mt-3 max-w-2xl text-base leading-7 text-green-50 md:text-lg">Check crop photos and explore general crop suggestions for your soil, season, and water availability.</p>
-        <a href="{{ route('scan.create') }}" class="mt-7 inline-flex items-center gap-2 rounded-xl bg-white px-6 py-3 font-bold text-green-800 shadow-lg transition hover:-translate-y-0.5 hover:bg-green-50 focus:outline-none focus:ring-4 focus:ring-white/40">
-            <span aria-hidden="true">🔍</span> Scan My Crop
-        </a>
+<section class="relative mb-8 overflow-hidden rounded-3xl bg-gradient-to-br from-green-800 via-green-700 to-emerald-600 px-6 py-8 text-white shadow-xl md:px-10 md:py-10">
+    <div class="pointer-events-none absolute -left-12 -top-16 h-64 w-64 rounded-full border-[28px] border-white/10"></div>
+    <div class="relative grid items-center gap-8 md:grid-cols-[1.1fr_0.9fr]">
+        <div class="max-w-3xl">
+            <p class="mb-3 inline-flex items-center gap-2 rounded-full bg-white/15 px-3 py-1 text-sm font-semibold text-green-50 ring-1 ring-white/20">
+                <span aria-hidden="true">🌱</span> Your farm companion
+            </p>
+            <h1 class="text-3xl font-bold tracking-tight md:text-4xl">Welcome back, {{ Auth::user()->name }}!</h1>
+            <p class="mt-3 max-w-2xl text-base leading-7 text-green-50 md:text-lg">Check crop photos and explore general crop suggestions for your soil, season, and water availability.</p>
+            <a href="{{ route('scan.create') }}" class="mt-7 inline-flex items-center gap-2 rounded-xl bg-white px-6 py-3 font-bold text-green-800 shadow-lg transition hover:-translate-y-0.5 hover:bg-green-50 focus:outline-none focus:ring-4 focus:ring-white/40">
+                <span aria-hidden="true">🔍</span> Scan My Crop
+            </a>
+        </div>
+        <figure class="relative">
+            <img src="{{ asset('images/farmers-in-field.png') }}" alt="Local farmers inspecting a green crop field" class="aspect-[718/426] w-full rounded-2xl object-cover shadow-lg ring-1 ring-white/30">
+            <figcaption class="absolute bottom-3 left-3 rounded-lg bg-black/55 px-3 py-2 text-sm font-semibold text-white">Supporting farmers, one field at a time</figcaption>
+        </figure>
     </div>
 </section>
 
