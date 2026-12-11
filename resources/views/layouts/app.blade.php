@@ -12,13 +12,13 @@
     <nav class="bg-green-700 text-white px-6 py-4 flex flex-wrap justify-between items-center gap-3 shadow">
         <a href="{{ route('dashboard') }}" class="text-xl font-bold">🌿 CropDoctor</a>
         <div class="flex flex-wrap items-center gap-2">
-            <a href="{{ route('scan.create') }}" class="inline-flex items-center rounded-lg bg-white px-4 py-2 text-sm font-semibold text-green-800 shadow-sm transition hover:bg-green-50 focus:outline-none focus:ring-2 focus:ring-white focus:ring-offset-2 focus:ring-offset-green-700">+ New Scan</a>
-            <a href="{{ route('crop-recommendation.index') }}" class="inline-flex items-center rounded-lg border border-green-300 px-4 py-2 text-sm font-medium text-white transition hover:bg-green-600 focus:outline-none focus:ring-2 focus:ring-white">Crop Recommendations (فصلوں کی تجاویز)</a>
-            <a href="{{ route('scan.history') }}" class="inline-flex items-center rounded-lg border border-green-300 px-4 py-2 text-sm font-medium text-white transition hover:bg-green-600 focus:outline-none focus:ring-2 focus:ring-white">History (تاریخ)</a>
-            <a href="{{ route('about') }}" class="inline-flex items-center rounded-lg border border-green-300 px-4 py-2 text-sm font-medium text-white transition hover:bg-green-600 focus:outline-none focus:ring-2 focus:ring-white" aria-label="About Aqsa Maryam">{{ Auth::user()->name }}</a>
+            <a href="{{ route('scan.create') }}" class="inline-flex items-center rounded-lg bg-white px-4 py-2 text-sm font-semibold text-green-800 shadow-sm transition hover:bg-green-100 focus:outline-none focus:ring-2 focus:ring-white focus:ring-offset-2 focus:ring-offset-green-700">+ New Scan</a>
+            <a href="{{ route('crop-recommendation.index') }}" class="inline-flex items-center rounded-lg bg-white px-4 py-2 text-sm font-semibold text-green-800 shadow-sm transition hover:bg-green-100 focus:outline-none focus:ring-2 focus:ring-white focus:ring-offset-2 focus:ring-offset-green-700">Crop Recommendations (فصلوں کی تجاویز)</a>
+            <a href="{{ route('scan.history') }}" class="inline-flex items-center rounded-lg bg-white px-4 py-2 text-sm font-semibold text-green-800 shadow-sm transition hover:bg-green-100 focus:outline-none focus:ring-2 focus:ring-white focus:ring-offset-2 focus:ring-offset-green-700">History (تاریخ)</a>
+            <a href="{{ route('about') }}" class="inline-flex items-center rounded-lg bg-white px-4 py-2 text-sm font-semibold text-green-800 shadow-sm transition hover:bg-green-100 focus:outline-none focus:ring-2 focus:ring-white focus:ring-offset-2 focus:ring-offset-green-700" aria-label="About Aqsa Maryam">{{ Auth::user()->name }}</a>
             <form method="POST" action="{{ route('logout') }}">
                 @csrf
-                <button type="submit" class="inline-flex items-center rounded-lg bg-green-900 px-4 py-2 text-sm font-medium text-white transition hover:bg-green-950 focus:outline-none focus:ring-2 focus:ring-white">Logout</button>
+                <button type="submit" class="inline-flex items-center rounded-lg bg-white px-4 py-2 text-sm font-semibold text-green-800 shadow-sm transition hover:bg-green-100 focus:outline-none focus:ring-2 focus:ring-white focus:ring-offset-2 focus:ring-offset-green-700">Logout</button>
             </form>
         </div>
     </nav>
