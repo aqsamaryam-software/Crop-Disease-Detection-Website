@@ -25,6 +25,7 @@
 
             if (activeRecognition) {
                 activeRecognition.stop();
+                return;
             }
 
             const recognition = new Recognition();
@@ -42,7 +43,7 @@
                 const options = Array.from(select.options).filter((option) => option.value);
                 const match = options.find((option) => {
                     const aliases = (option.dataset.voiceAliases || '').split('|').map(normalize).filter(Boolean);
-                    return aliases.some((alias) => alternatives.some((transcript) => transcript.includes(alias) || alias.includes(transcript)));
+                    return aliases.some((alias) => alternatives.some((transcript) => transcript.length >= 3 && (transcript.includes(alias) || (alias.length >= 3 && alias.includes(transcript))));
                 });
 
                 if (match) {

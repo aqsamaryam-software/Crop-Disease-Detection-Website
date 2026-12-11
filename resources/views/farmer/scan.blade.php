@@ -47,8 +47,8 @@
                 @error('image')<p class="text-red-500 text-xs mt-1">{{ $message }}</p>@enderror
             </div>
 
-            <p class="mb-4 text-xs leading-5 text-gray-500">Voice input uses your browser's speech recognition and may require internet and microphone permission. It only selects the crop type; disease checking still uses the uploaded photo.</p>
-            <p class="mb-4 text-xs leading-5 text-gray-500" lang="ur" dir="rtl">آواز کی سہولت براؤزر کی اسپیچ ریکگنیشن استعمال کرتی ہے اور انٹرنیٹ و مائیک کی اجازت مانگ سکتی ہے۔ یہ صرف فصل منتخب کرتی ہے؛ بیماری کی جانچ اپ لوڈ کی گئی تصویر سے ہوتی ہے۔</p>
+            <p class="mb-4 text-xs leading-5 text-gray-500">Voice input uses your browser's speech recognition and may require internet and microphone permission. Your browser may process speech using its speech service. It only selects the crop type; disease checking still uses the uploaded photo.</p>
+            <p class="mb-4 text-xs leading-5 text-gray-500" lang="ur" dir="rtl">آواز کی سہولت براؤزر کی اسپیچ ریکگنیشن استعمال کرتی ہے اور انٹرنیٹ و مائیک کی اجازت مانگ سکتی ہے۔ براؤزر آواز کو اپنی اسپیچ سروس سے پروسیس کر سکتا ہے۔ یہ صرف فصل منتخب کرتی ہے؛ بیماری کی جانچ اپ لوڈ کی گئی تصویر سے ہوتی ہے۔</p>
 
             <button type="submit" class="w-full bg-green-600 text-white py-3 rounded-lg font-semibold hover:bg-green-700 text-lg">🔍 Diagnose My Crop <span lang="ur" dir="rtl">(فصل کی جانچ کریں)</span></button>
         </form>
