@@ -43,7 +43,11 @@
                 const options = Array.from(select.options).filter((option) => option.value);
                 const match = options.find((option) => {
                     const aliases = (option.dataset.voiceAliases || '').split('|').map(normalize).filter(Boolean);
-                    return aliases.some((alias) => alternatives.some((transcript) => transcript.length >= 3 && (transcript.includes(alias) || (alias.length >= 3 && alias.includes(transcript))));
+                    return aliases.some((alias) => alternatives.some((transcript) => {
+                        const containsAlias = transcript.length >= 3 && transcript.includes(alias);
+                        const matchesPartialTranscript = alias.length >= 3 && transcript.length >= 3 && alias.includes(transcript);
+                        return containsAlias || matchesPartialTranscript;
+                    }));
                 });
 
                 if (match) {
