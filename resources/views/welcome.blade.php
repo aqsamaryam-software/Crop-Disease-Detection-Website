@@ -136,39 +136,43 @@
         <section id="pricing" class="mx-auto max-w-7xl px-5 py-16 lg:px-8 lg:py-20">
             <div class="mx-auto max-w-2xl text-center">
                 <p class="text-sm font-bold uppercase tracking-wider text-green-700">Simple, transparent pricing</p>
-                <h2 class="mt-3 text-3xl font-extrabold tracking-tight text-gray-900 sm:text-4xl">Useful tools, free to use.</h2>
-                <p class="mt-4 text-lg leading-7 text-gray-600">This project currently has one plan. No paid tiers or payment system are offered.</p>
-                <p class="mt-2 text-gray-600" lang="ur" dir="rtl">اس وقت تمام دستیاب سہولیات مفت ہیں۔ کوئی ادائیگی یا سبسکرپشن پلان موجود نہیں۔</p>
+                <h2 class="mt-3 text-3xl font-extrabold tracking-tight text-gray-900 sm:text-4xl">Start free, then choose a plan.</h2>
+                <p class="mt-4 text-lg leading-7 text-gray-600">Proposed pricing: your first month is free, followed by the plans below in Pakistani rupees.</p>
+                <p class="mt-2 text-gray-600" lang="ur" dir="rtl">مجوزہ قیمتیں: پہلا مہینہ مفت، اس کے بعد منصوبوں کی قیمت پاکستانی روپے میں ہوگی۔</p>
             </div>
 
-            <article class="mx-auto mt-10 max-w-3xl overflow-hidden rounded-3xl border-2 border-green-600 bg-white shadow-xl">
-                <div class="grid md:grid-cols-[0.85fr_1.15fr]">
-                    <div class="bg-gradient-to-br from-green-800 to-emerald-600 p-7 text-white md:p-9">
-                        <span class="inline-flex rounded-full bg-white/15 px-3 py-1 text-sm font-bold ring-1 ring-white/25">Current plan</span>
-                        <h3 class="mt-5 text-2xl font-extrabold">Free</h3>
-                        <p class="mt-3 flex items-baseline gap-2">
-                            <span class="text-4xl font-extrabold">PKR 0</span>
-                            <span class="text-green-100">/ month</span>
+            <div class="mx-auto mt-10 grid max-w-7xl gap-5 sm:grid-cols-2 xl:grid-cols-4">
+                <article class="flex flex-col rounded-2xl border-2 border-green-600 bg-green-50 p-6 shadow-sm">
+                    <span class="inline-flex w-fit rounded-full bg-green-100 px-3 py-1 text-sm font-bold text-green-800">Proposed: first month free</span>
+                    <h3 class="mt-5 text-xl font-extrabold text-gray-900">Free trial</h3>
+                    <p class="mt-3 flex items-baseline gap-2 text-gray-900">
+                        <span class="text-3xl font-extrabold">PKR 0</span>
+                        <span class="text-gray-600">/ first month</span>
+                    </p>
+                    <p class="mt-4 flex-1 leading-6 text-gray-600">Planned introductory offer for new users. Current project features remain free for now.</p>
+                    @auth
+                        <a href="{{ route('dashboard') }}" class="mt-6 inline-flex justify-center rounded-xl bg-green-700 px-4 py-3 font-bold text-white transition hover:bg-green-800">Go to dashboard</a>
+                    @else
+                        <a href="{{ route('register') }}" class="mt-6 inline-flex justify-center rounded-xl bg-green-700 px-4 py-3 font-bold text-white transition hover:bg-green-800">Create an account</a>
+                    @endauth
+                </article>
+                @foreach ([
+                    ['name' => 'Basic', 'price' => '500'],
+                    ['name' => 'Standard', 'price' => '1,000'],
+                    ['name' => 'Premium', 'price' => '2,000'],
+                ] as $plan)
+                    <article class="flex flex-col rounded-2xl border border-gray-200 bg-white p-6 shadow-sm">
+                        <span class="inline-flex w-fit rounded-full bg-amber-100 px-3 py-1 text-sm font-bold text-amber-800">Coming soon</span>
+                        <h3 class="mt-5 text-xl font-extrabold text-gray-900">{{ $plan['name'] }}</h3>
+                        <p class="mt-3 flex items-baseline gap-2 text-gray-900">
+                            <span class="text-3xl font-extrabold">PKR {{ $plan['price'] }}</span>
+                            <span class="text-gray-600">/ month</span>
                         </p>
-                        <p class="mt-4 leading-6 text-green-50">No payment required to use the current project features.</p>
-                        @auth
-                            <a href="{{ route('dashboard') }}" class="mt-7 inline-flex w-full justify-center rounded-xl bg-white px-5 py-3 font-bold text-green-900 transition hover:bg-green-50">Go to dashboard</a>
-                        @else
-                            <a href="{{ route('register') }}" class="mt-7 inline-flex w-full justify-center rounded-xl bg-white px-5 py-3 font-bold text-green-900 transition hover:bg-green-50">Create an account</a>
-                        @endauth
-                    </div>
-                    <div class="p-7 md:p-9">
-                        <h4 class="text-lg font-bold text-gray-900">Included in the current project</h4>
-                        <ul class="mt-5 space-y-4 text-gray-700">
-                            <li class="flex gap-3"><span class="font-bold text-green-700" aria-hidden="true">✓</span><span>Crop photo checks with a basic image-based estimate</span></li>
-                            <li class="flex gap-3"><span class="font-bold text-green-700" aria-hidden="true">✓</span><span>General crop suggestions based on soil, season, and water availability</span></li>
-                            <li class="flex gap-3"><span class="font-bold text-green-700" aria-hidden="true">✓</span><span>English and Urdu guidance, with voice-assisted input</span></li>
-                            <li class="flex gap-3"><span class="font-bold text-green-700" aria-hidden="true">✓</span><span>Personal crop-check history after signing in</span></li>
-                        </ul>
-                        <p class="mt-6 border-t border-gray-100 pt-4 text-sm leading-6 text-gray-500">Crop checks and recommendations are educational starting points, not confirmed diagnoses or guaranteed farming outcomes. Paid plans are not currently available.</p>
-                    </div>
-                </div>
-            </article>
+                        <p class="mt-4 flex-1 leading-6 text-gray-600">Planned monthly plan. Details and sign-up will be available when paid plans launch.</p>
+                    </article>
+                @endforeach
+            </div>
+            <p class="mx-auto mt-8 max-w-3xl text-center text-sm leading-6 text-gray-500">Prices are proposed for display only. Paid subscriptions and payment processing are not enabled; current project features remain free. Crop checks and recommendations are educational starting points, not confirmed diagnoses or guaranteed farming outcomes.</p>
         </section>
 
         <section class="mx-auto max-w-7xl px-5 py-14 lg:px-8">
