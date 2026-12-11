@@ -8,6 +8,7 @@ use Illuminate\Support\Facades\Route;
 
 // Public routes
 Route::get('/', fn() => view('welcome'));
+Route::get('/about', fn() => view('about'))->name('about');
 Route::get('/register', [AuthController::class, 'registerForm'])->name('register');
 Route::post('/register', [AuthController::class, 'register']);
 Route::get('/login', [AuthController::class, 'loginForm'])->name('login');
