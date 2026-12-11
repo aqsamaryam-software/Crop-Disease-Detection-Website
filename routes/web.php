@@ -3,6 +3,7 @@
 use App\Http\Controllers\ScanController;
 use App\Http\Controllers\AuthController;
 use App\Http\Controllers\AdminController;
+use App\Http\Controllers\CropRecommendationController;
 use Illuminate\Support\Facades\Route;
 
 // Public routes
@@ -20,6 +21,8 @@ Route::middleware('auth')->group(function () {
     Route::post('/scan', [ScanController::class, 'diagnose'])->name('scan.diagnose');
     Route::get('/scan/{scan}', [ScanController::class, 'result'])->name('scan.result');
     Route::get('/history', [ScanController::class, 'history'])->name('scan.history');
+    Route::get('/crop-recommendation', [CropRecommendationController::class, 'index'])->name('crop-recommendation.index');
+    Route::post('/crop-recommendation', [CropRecommendationController::class, 'recommend'])->name('crop-recommendation.recommend');
 });
 
 // Admin routes

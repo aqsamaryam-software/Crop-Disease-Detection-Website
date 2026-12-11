@@ -18,6 +18,9 @@
                class="bg-white text-green-700 px-4 py-1 rounded text-sm font-medium">
                 + New Scan
             </a>
+            <a href="{{ route('crop-recommendation.index') }}" class="text-white text-sm">
+                Crop Recommendations
+            </a>
             <a href="{{ route('scan.history') }}" 
                class="text-white text-sm">
                 History

@@ -39,6 +39,14 @@
     </a>
 </div>
 
+<div class="mb-6 rounded-xl bg-green-50 p-6 shadow">
+    <h3 class="text-lg font-semibold text-green-900">Choose crops for your soil</h3>
+    <p class="mt-2 mb-4 text-green-800">Get general crop suggestions based on your soil, season, and water availability.</p>
+    <a href="{{ route('crop-recommendation.index') }}" class="inline-block rounded-lg bg-green-700 px-5 py-3 font-semibold text-white hover:bg-green-800">
+        Soil-Based Crop Recommendation
+    </a>
+</div>
+
 <!-- Recent Scans -->
 @if($recentScans->count() > 0)
 <div class="bg-white rounded-xl p-6 shadow">
