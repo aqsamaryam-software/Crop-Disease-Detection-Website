@@ -54,6 +54,57 @@
     <span class="inline-flex shrink-0 items-center justify-center rounded-xl bg-green-700 px-5 py-3 text-center font-bold text-white transition group-hover:bg-green-800">Explore recommendations <span class="ml-2" aria-hidden="true">→</span></span>
 </a>
 
+<section class="mb-8 rounded-2xl border border-gray-100 bg-white p-6 shadow-sm md:p-8">
+    <div class="max-w-2xl">
+        <p class="text-sm font-bold uppercase tracking-wide text-green-700">A simple guide</p>
+        <h2 class="mt-2 text-2xl font-bold text-gray-900">Getting started is easy</h2>
+        <p class="mt-2 leading-6 text-gray-600">Choose the tool that matches what you want to find out, then follow the steps on screen.</p>
+    </div>
+    <div class="mt-6 grid gap-4 md:grid-cols-3">
+        <article class="rounded-xl bg-green-50 p-5">
+            <span class="grid h-10 w-10 place-items-center rounded-full bg-green-700 font-bold text-white">1</span>
+            <h3 class="mt-4 font-bold text-gray-900">Check a crop photo</h3>
+            <p class="mt-2 text-sm leading-6 text-gray-600">Open Scan My Crop, choose the crop type, and upload a clear leaf photo. Voice input can help select the crop.</p>
+        </article>
+        <article class="rounded-xl bg-blue-50 p-5">
+            <span class="grid h-10 w-10 place-items-center rounded-full bg-blue-700 font-bold text-white">2</span>
+            <h3 class="mt-4 font-bold text-gray-900">Get soil-based suggestions</h3>
+            <p class="mt-2 text-sm leading-6 text-gray-600">Choose your soil, season, and water availability to see general crop suggestions in English and Urdu.</p>
+        </article>
+        <article class="rounded-xl bg-amber-50 p-5">
+            <span class="grid h-10 w-10 place-items-center rounded-full bg-amber-600 font-bold text-white">3</span>
+            <h3 class="mt-4 font-bold text-gray-900">Review and verify</h3>
+            <p class="mt-2 text-sm leading-6 text-gray-600">Read or listen to the result, then confirm important crop or treatment decisions with a local agriculture expert.</p>
+        </article>
+    </div>
+</section>
+
+<section class="mb-8 grid gap-6 md:grid-cols-2">
+    <article class="rounded-2xl border border-green-100 bg-white p-6 shadow-sm md:p-7">
+        <div class="flex items-center gap-3">
+            <span class="grid h-11 w-11 place-items-center rounded-xl bg-green-50 text-xl" aria-hidden="true">📸</span>
+            <h2 class="text-xl font-bold text-gray-900">Tips for a clearer crop photo</h2>
+        </div>
+        <ul class="mt-5 space-y-3 text-sm leading-6 text-gray-600">
+            <li class="flex gap-3"><span class="font-bold text-green-700">✓</span><span>Take the photo in good natural light.</span></li>
+            <li class="flex gap-3"><span class="font-bold text-green-700">✓</span><span>Focus on one affected leaf and keep it steady.</span></li>
+            <li class="flex gap-3"><span class="font-bold text-green-700">✓</span><span>Keep the leaf and its visible symptoms in the frame.</span></li>
+            <li class="flex gap-3"><span class="font-bold text-green-700">✓</span><span>Choose the correct crop type before uploading.</span></li>
+        </ul>
+        <a href="{{ route('scan.create') }}" class="mt-5 inline-flex rounded-lg bg-green-700 px-4 py-2 font-semibold text-white transition hover:bg-green-800">Upload a crop photo</a>
+    </article>
+
+    <article class="rounded-2xl border border-amber-200 bg-amber-50 p-6 shadow-sm md:p-7">
+        <div class="flex items-center gap-3">
+            <span class="grid h-11 w-11 place-items-center rounded-xl bg-white text-xl" aria-hidden="true">🌦️</span>
+            <h2 class="text-xl font-bold text-amber-950">A helpful reminder</h2>
+        </div>
+        <p class="mt-4 leading-7 text-amber-950">Crop suitability depends on more than soil type. Local weather, soil test results, crop variety, planting time, and available water can all affect the outcome.</p>
+        <p class="mt-3 leading-7 text-amber-950" lang="ur" dir="rtl">فصل کی موزونیت صرف مٹی کی قسم پر منحصر نہیں ہوتی۔ مقامی موسم، مٹی کے ٹیسٹ، فصل کی قسم، کاشت کا وقت اور پانی کی دستیابی بھی نتیجے پر اثر انداز ہوتے ہیں۔</p>
+        <a href="{{ route('crop-recommendation.index') }}" class="mt-5 inline-flex rounded-lg border border-amber-700 px-4 py-2 font-semibold text-amber-900 transition hover:bg-amber-100">Explore crop suggestions</a>
+    </article>
+</section>
+
 <section class="overflow-hidden rounded-2xl border border-gray-100 bg-white shadow-sm">
     <div class="flex flex-wrap items-center justify-between gap-3 border-b border-gray-100 px-6 py-5 md:px-7">
         <div>
